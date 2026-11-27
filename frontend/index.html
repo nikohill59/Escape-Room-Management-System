@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Escape Room Login</title>
+
+    <!-- Connects this page to your CSS file -->
+    <link rel="stylesheet" href="src/style.css">
+</head>
+
+<body>
+
+    <main>
+
+        <section class="login-screen">
+
+            <h1>Log In</h1>
+
+            <form id="login-form">
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter password"
+                        required
+                    >
+                </div>
+
+                <button type="submit" id="login-button">
+                    Log In
+                </button>
+
+            </form>
+
+            <p class="role-message">
+                Access based on role (Customer, Game Master, Admin)
+            </p>
+
+        </section>
+
+        <section class="reservations-screen">
+            <h1>My Reservations & Waivers </h1>
+            <div class="reservation-card">
+
+    <!-- Active reservation information -->
+    <div id="active-reservation-details">
+
+        <div class="reservation-header">
+            <strong>The Library</strong>
+
+            <span id="reservation-date">
+                Nov 15, 2026
+            </span>
+
+            <strong>The Brainy Bunch</strong>
+        </div>
+
+        <div class="reservation-status">
+            <p>
+                Reservation:
+                <span id="reservation-status" class="status confirmed">
+                    Confirmed
+                </span>
+            </p>
+
+            <p>
+                Waiver:
+                <span id="waiver-status" class="status">
+                    Not Signed
+                </span>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Empty reservation state -->
+    <div id="empty-reservation-message">
+        No active reservation.
+    </div>
+
+    <!-- Reservation buttons -->
+    <div class="reservation-buttons">
+
+        <button id="start-session-button">
+            Start Session
+        </button>
+
+        <button id="view-reservation-button">
+            View
+        </button>
+
+        <button id="change-reservation-button">
+            Change
+        </button>
+
+        <button id="cancel-reservation-button">
+            Cancel
+        </button>
+
+        <button id="new-reservation-button">
+            Make New Reservation
+        </button>
+
+    </div>
+
+            <!-- Change / New Reservation controls -->
+            <div id="change-reservation-panel">
+
+                <label for="new-reservation-date">
+                    New Date:
+                </label>
+
+                <input
+                    type="date"
+                    id="new-reservation-date"
+                    value="2026-11-15"
+                >
+
+                <button id="save-reservation-change">
+                    Save
+                </button>
+
+                <button id="cancel-reservation-change">
+                    Never Mind
+                </button>
+
+            </div>
+
+            <p id="waiver-success-message">
+                Waiver completed successfully.
+            </p>
+
+        </div>
+             <p class="reservation-note">
+                You must have a valid reservation and signed waiver before starting a session.
+            </p>
+        </section>
+
+                <section class="cannot-start-screen">
+
+                    <h1>Cannot Start Session</h1>
+
+                    <div class="error-message">
+                        Reservation invalid or required waiver missing.
+                    </div>
+
+                    <button id="complete-waiver-button">
+                        Complete Waiver
+                    </button>
+
+                    <button id="back-to-reservations-button">
+                        Back to Reservations
+                    </button>
+
+                </section>
+
+                <section class="game-session-screen">
+
+                <h1>Escape Room Session</h1>
+
+                <div class="session-info">
+                    <p><strong>Room:</strong> The Library</p>
+                    <p><strong>Time Left:</strong> <span id="time-left">60:00</span></p>
+                </div>
+
+                <h2 class="puzzle-number">Puzzle 1 of 2</h2>
+
+                <div class="puzzle-question">
+                    How many months are in a year?
+                </div>
+
+                <div class="answer-row">
+                    <label for="puzzle-answer">Answer:</label>
+
+                    <input
+                        type="text"
+                        id="puzzle-answer"
+                    >
+                </div>
+
+        <div class="puzzle-buttons">
+            <button id="submit-answer-button">
+                Submit Answer
+            </button>
+
+            <button id="hint-button">
+                Get Hint
+            </button>
+        </div>
+
+        <div class="hint-message">
+            Hint: Think about the months.
+        </div>
+
+        <div class="incorrect-message">
+            Incorrect, try again.
+        </div>
+
+        <div class="session-progress">
+            <span>Attempts: <strong id="attempt-count">0</strong></span>
+            <span>Hints Used: <strong id="hint-count">0</strong> of 3</span>
+        </div>
+
+        <p class="session-note">
+            After the final hint, the system displays “No more hints available.”
+            When the time is up, the session ends and shows the results.
+        </p>
+
+        </section>
+
+    <section class="session-results-screen">
+
+        <h1>Session Results</h1>
+
+        <div class="escaped-banner">
+            Escaped!
+        </div>
+
+        <div class="results-card">
+            <p>
+                <strong>Completion Time:</strong>
+                <span id="completion-time">0:00</span>
+            </p>
+
+            <p>
+                <strong>Final Score:</strong>
+                <span id="final-score">0</span>
+            </p>
+
+            <p>
+                <strong>Attempts:</strong>
+                <span id="result-attempts">0</span>
+            </p>
+
+            <p>
+                <strong>Hints Used:</strong>
+                <span id="result-hints">0</span>
+            </p>
+        </div>
+
+        <button id="view-leaderboard-button">
+            View Leaderboard
+        </button>
+
+        <p class="results-note">
+            If timer expires: Time's Up instead of Escaped.
+        </p>
+
+    </section>
+
+    <section class="leaderboard-screen">
+
+    <h1>Room Leaderboard</h1>
+
+    <div class="leaderboard-room">
+        The Library
+    </div>
+
+    <table class="leaderboard-table">
+        <thead>
+            <tr>
+                <th>Rank</th>
+                <th>Team</th>
+                <th>Score</th>
+            </tr>
+        </thead>
+
+        <tbody id="leaderboard-body">
+        </tbody>
+    </table>
+
+    <button id="done-button">
+        Done
+    </button>
+
+    </section>
+
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+
+</body>
+
+</html>

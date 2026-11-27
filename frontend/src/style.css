@@ -1,0 +1,516 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-screen {
+    width: 360px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.login-screen h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    width: 90px;
+    font-weight: bold;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+#login-button {
+    display: block;
+    width: 150px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#login-button:hover {
+    background-color: #125ea8;
+}
+
+.role-message {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.reservations-screen {
+    width: 520px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    display: none;
+}
+
+.reservations-screen h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.reservation-card {
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.reservation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.reservation-status {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 15px;
+}
+
+.status {
+    padding: 5px 10px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+.confirmed,
+.signed {
+    background-color: #c8f7c5;
+    color: #1b5e20;
+}
+
+.reservation-buttons {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.reservation-buttons button {
+    padding: 8px 14px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#start-session-button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+}
+
+.reservation-note {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 15px;
+    font-size: 13px;
+    font-style: italic;
+}
+
+.cannot-start-screen {
+    width: 420px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+
+    display: none;
+    text-align: center;
+}
+
+.cannot-start-screen h1 {
+    margin-top: 0;
+}
+
+.error-message {
+    background-color: #ffd6d6;
+    color: #b00020;
+
+    border: 1px solid #ff7f7f;
+    border-radius: 6px;
+
+    padding: 15px;
+    margin-bottom: 20px;
+
+    font-weight: bold;
+}
+
+#complete-waiver-button,
+#back-to-reservations-button {
+    display: block;
+
+    width: 200px;
+    margin: 10px auto;
+
+    padding: 10px;
+
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#complete-waiver-button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+}
+
+.game-session-screen {
+    display: none;
+    width: 520px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.game-session-screen h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.session-info {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #aaa;
+}
+
+.session-info p {
+    margin: 5px 0 10px;
+}
+
+.puzzle-number {
+    text-align: center;
+    font-size: 18px;
+    margin: 12px 0;
+}
+
+.puzzle-question {
+    text-align: center;
+    background-color: #e3f0ff;
+    border: 1px solid #8cbbe8;
+    border-radius: 6px;
+    padding: 8px;
+    font-weight: bold;
+}
+
+.answer-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 12px 0;
+}
+
+.answer-row label {
+    margin-right: 5px;
+}
+
+.answer-row input {
+    width: 170px;
+    padding: 6px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+.puzzle-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.puzzle-buttons button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#submit-answer-button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+}
+
+#hint-button {
+    background-color: #e3f0ff;
+    border: 1px solid #8cbbe8;
+}
+
+.hint-message {
+    text-align: center;
+    background-color: #fff4cc;
+    border: 1px solid #e6c75c;
+    border-radius: 6px;
+    padding: 6px;
+    margin-bottom: 8px;
+
+    display: none;
+}
+
+.incorrect-message {
+    text-align: center;
+    background-color: #ffd6d6;
+    color: #b00020;
+    border: 1px solid #ff7f7f;
+    border-radius: 6px;
+    padding: 6px;
+    margin-bottom: 10px;
+
+    display: none;
+}
+
+.session-progress {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid #aaa;
+    padding-top: 10px;
+    font-size: 14px;
+}
+
+.session-note {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.session-results-screen {
+    display: none;
+
+    width: 420px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.session-results-screen h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.escaped-banner {
+    text-align: center;
+
+    background-color: #c8f7c5;
+    color: #1b5e20;
+
+    border: 1px solid #72c96b;
+    border-radius: 8px;
+
+    padding: 10px;
+
+    font-size: 26px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.results-card {
+    width: 260px;
+    margin: 0 auto;
+
+    border: 1px solid #aaa;
+    border-radius: 8px;
+
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+.results-card p {
+    margin: 8px 0;
+}
+
+#view-leaderboard-button {
+    display: block;
+
+    width: 180px;
+    margin: 20px auto;
+
+    padding: 10px;
+
+    background-color: #1976d2;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.results-note {
+    text-align: center;
+    background-color: #eeeeee;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-style: italic;
+}
+
+.leaderboard-screen {
+    display: none;
+
+    width: 420px;
+    background-color: white;
+    border: 2px solid #555;
+    border-radius: 12px;
+    padding: 25px;
+
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.leaderboard-screen h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.leaderboard-room {
+    text-align: center;
+    background-color: #e3f0ff;
+    border-radius: 6px;
+    padding: 8px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+    border: 1px solid #aaa;
+    padding: 8px;
+    text-align: center;
+}
+
+.leaderboard-table th {
+    background-color: #eeeeee;
+}
+
+.current-team {
+    background-color: #c8f7c5;
+}
+
+#done-button {
+    display: block;
+    width: 130px;
+
+    margin: 30px auto 0;
+    padding: 10px;
+
+    background-color: #1976d2;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#waiver-success-message {
+    display: none;
+    text-align: center;
+    background-color: #c8f7c5;
+    color: #1b5e20;
+    padding: 8px;
+    border-radius: 5px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.cancelled {
+    background-color: #ffd6d6;
+    color: #b00020;
+}
+
+#change-reservation-panel {
+    display: none;
+    text-align: center;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #eeeeee;
+    border-radius: 6px;
+}
+
+#new-reservation-date {
+    padding: 6px;
+    margin: 0 8px;
+}
+
+#save-reservation-change,
+#cancel-reservation-change {
+    padding: 6px 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#empty-reservation-message {
+    display: none;
+    text-align: center;
+    padding: 25px;
+    font-weight: bold;
+    color: #666;
+}
+
+#new-reservation-button {
+    display: none;
+
+    padding: 8px 14px;
+
+    background-color: #1976d2;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: bold;
+    cursor: pointer;
+}
